@@ -1,7 +1,7 @@
 name: Build and Push Docker
 on:
   push:
-    branches: [actividad_3]
+    branches: [main, actividad_3]
 jobs:
   checkout:
     runs-on: ubuntu-latest
